@@ -1,0 +1,40 @@
+==================== 2026-07-17T02:45:44.300643Z | 019f6df7-30d8-78e1-85fa-3211d2138501 ====================
+02:45:44.304170 [info ]: Installing dbt project and profile setup
+02:45:44.314661 [info ]: Info Created .vscode/extensions.json with dbt extension recommendation
+02:45:44.316176 [info ]: Success Project created successfully!
+02:45:44.316212 [info ]: Info Project name: ecommerce_project
+02:45:44.316225 [info ]: Info Project directory: ecommerce_project
+02:45:44.316419 [info ]: Info Setting up your profile...
+02:45:44.319849 [info ]: Info Creating new profile...
+02:47:21.213697 [info ]: No dbt_cloud.yml found - proceeding without cloud pre-population
+02:48:18.562077 [info ]: Success Profile written to /Users/krisweber/.dbt/profiles.yml
+02:48:18.565193 [info ]: Validating profile inputs, adapters, and connection
+
+02:48:18.567155 [info ]: dbt-fusion 2.0.0-preview.200
+02:48:18.576841 [info ]: Started loading project
+02:48:18.606838 [info ]: Loading ~/.dbt/profiles.yml
+02:48:18.620657 [info ]: Finished loading project [  0.04s]
+02:48:18.626404 [info ]: Started debugging
+02:48:18.627275 [info ]: Debugging profile: dev
+02:48:18.627306 [info ]: Debugging dbt version: 2.0.0-preview.200
+02:48:18.627333 [info ]: Debugging platform: macos aarch64 (unix)
+02:48:18.627871 [info ]: Debugging adapter type: snowflake (remote)
+02:48:18.678322 [info ]: Debugging dependencies:
+  git: OK
+02:48:18.681721 [info ]: Debugging connection:
+  "account": "knweber94",
+  "user": "Kris",
+  "database": "SnowflakeDB",
+  "warehouse": "SnowflakeWH",
+  "schema": "snowflake_dbt"
+02:48:21.445786 [info ]: Finished debugging [  2.82s]
+02:48:21.448275 [error]: [AuthenticationFailed (dbt1011)]: dbt was unable to connect to the specified database.
+The following error was returned:
+
+[Snowflake] 261004 (08004): failed to auth for unknown reason. HTTP: 404, URL: https://knweber94.snowflakecomputing.com:443/session/v1/login-request?databaseName=SnowflakeDB&requestId=a16937be-8d83-45c0-416a-8c62d275f04e&request_guid=0b7591d4-bf96-47e2-6ab8-5dbdd4971332&schemaName=snowflake_dbt&warehouse=SnowflakeWH
+
+Check your database credentials and try again. For more information, visit:
+https://docs.getdbt.com/docs/core/connect-data-platform/connection-profiles
+02:48:22.178994 [info ]: 
+==================== Execution Summary =====================
+Finished 'init' with 1 error for target 'dev' [2m 38s]
